@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import "./globals.css";
+// import "./globals.css";
 import HomeLayout from "./Layout/HomeLayout";
 import { AppNotifyProvider } from "./context/AppNotify";
 import { SearchContextProvider } from "./context/SearchContext";
@@ -29,6 +29,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </SearchContextProvider>
         </Providers>
         {/* <PwaInstallPrompt /> */}
+        <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "085974f853604638bbaeee03acc37110"}'></script>
       </body>
     </html>
   );
