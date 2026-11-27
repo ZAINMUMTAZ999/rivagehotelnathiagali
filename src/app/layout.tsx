@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
-// import "./globals.css";
+
 import HomeLayout from "./Layout/HomeLayout";
 import { AppNotifyProvider } from "./context/AppNotify";
 import { SearchContextProvider } from "./context/SearchContext";
 import Providers from "./utils/page";
-// import PwaInstallPrompt from "./components/PwaInstallPrompt";
-// import PwaInstallPrompt from "./components/PwaInstallPrompt";
-
+import Script from "next/script";
+import "./globals.css";
 
 export const metadata: Metadata = {
   title: "HotelWebApp - in Islamabad",
@@ -29,7 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </SearchContextProvider>
         </Providers>
         {/* <PwaInstallPrompt /> */}
-        <script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "085974f853604638bbaeee03acc37110"}'></script>
+        <Script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "085974f853604638bbaeee03acc37110"}' strategy="afterInteractive"></Script>
       </body>
     </html>
   );
