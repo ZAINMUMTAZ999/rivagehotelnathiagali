@@ -73,9 +73,15 @@ export type addReviewTypes = {
   message: string;
 };
 
+// <<<<<<< HEAD
 // const Base_Url_API = "http://localhost:3000";
 
 const Base_Url_API = "https://backend-hotel-omega.vercel.app/api";
+
+// const Base_Url_API = "http://localhost:8000/api";
+// 
+// const Base_Url_API = "https://backend-hotel-omega.vercel.app/api";
+// >>>>>>> 32ee01a (as)
 
 const deleteJobApi = async (hotelId: string) => {
   const response = await fetch(`${Base_Url_API}/delete/${hotelId}`, {
